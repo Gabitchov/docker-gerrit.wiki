@@ -10,7 +10,7 @@
      - User : cn=admin,dc=example,dc=org
      - Password : admin
   * Add group "gerrit" of type Unit Group
-  * Add gerrit subgroups "people" and "groups" of type PosixGroup
+  * Add gerrit subgroups "people" and "groups" of type Unit Group
   * Add a user of type posixAccount in people group (ex: Pipo Yolo)
 ## Gerrit
   * Go to [Gerrit](http://localhost:8080)
