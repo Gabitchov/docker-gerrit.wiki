@@ -1,0 +1,16 @@
+# Getting Started
+## Prerequesite
+  - Docker Compose [Installation Guide ](https://docs.docker.com/compose/install/)
+## Deploy Services
+  * Clone the repository
+  * At root project, executes this : `docker-compose up --build`
+## LDAP : Create User and Group
+  * Go to [LDAP UI](http://localhost:34354)
+  * Connect with administrator account
+     - User : cn=admin,dc=example,dc=org
+     - Password : admin
+  * Add groups people and gerrit de type posixGroup
+  * Add a user of type posixAccount in people group (ex: Pipo Yolo)
+## Gerrit
+  * Go to [Gerrit](http://localhost:8080)
+  * Enter the user id (i.e. pyolo for Pipo Yolo) and its password
