@@ -3,9 +3,9 @@
   - Docker Compose [Installation Guide ](https://docs.docker.com/compose/install/)
 ## Deploy Services
   * Clone the repository
-  * At root project, executes this : `docker-compose up --build`
+  * At root project, executes this : `docker-compose up -d --build`
 ## LDAP : Create User and Group
-  * Go to [LDAP UI](http://localhost:34354)
+  * Go to [LDAP UI](https://localhost:3454)
   * Connect with administrator account
      - User : cn=admin,dc=example,dc=org
      - Password : admin
