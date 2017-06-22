@@ -9,8 +9,8 @@
   * Connect with administrator account
      - User : cn=admin,dc=example,dc=org
      - Password : admin
-  * Add group "gerrit" de type posixGroup
-  * Add gerrit subgroups "people" and "groups"
+  * Add group "gerrit" of type Unit Group
+  * Add gerrit subgroups "people" and "groups" of type PosixGroup
   * Add a user of type posixAccount in people group (ex: Pipo Yolo)
 ## Gerrit
   * Go to [Gerrit](http://localhost:8080)
